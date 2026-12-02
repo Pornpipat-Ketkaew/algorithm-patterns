@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>08 · Binary search &amp; prefix sums</title>
+<link rel="stylesheet" href="assets/site.css">
+<script>(function(){try{var l=localStorage.getItem('alg-lang'),t=localStorage.getItem('alg-theme');var h=document.documentElement;if(l)h.dataset.lang=l;h.dataset.theme=t||'light';}catch(e){}})();</script>
+<style>:root{--chc:#c2185b}</style>
+</head>
+<body>
+<header class="top">
+  <button id="menuBtn" aria-label="menu">☰</button>
+  <a class="brand" href="index.html"><span class="logo">A</span><span><span class="en">Algorithm Patterns · How &amp; Solution</span><span class="th">รูปแบบอัลกอริทึม · วิธีคิดและโค้ดเฉลย</span></span></a>
+  <span class="sp"></span>
+  <a class="btn" href="https://pornpipat-ketkaew.github.io/dsa-grader-course/"><span class="en">Course home</span><span class="th">หน้าหลักคอร์ส</span></a>
+  <span class="seg"><button data-setlang="en">EN</button><button data-setlang="th">ไทย</button></span>
+  <button id="themeBtn" title="dark / light">◐</button>
+</header>
+<div class="wrap">
+<nav class="side"><input id="search" class="search" placeholder="Search problems… / ค้นหา…">
+<ul><li><a href="index.html" class=""><span class="en">🏠 Home: all algorithms</span><span class="th">🏠 หน้าแรก: อัลกอริทึมทั้งหมด</span></a></li></ul>
+<div class="fam"><span class="en">Searching</span><span class="th">การค้นหา</span></div>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">01</span><a href="alg-binary-search.html" class=""><span class="en">Binary search</span><span class="th">การค้นหาแบบทวิภาค (Binary search)</span></a></summary><ul>
+<li><a class="" href="ex01e3.html"><span class="k">1</span><span class="pid">ex01e3</span></a></li>
+<li><a class="" href="ex02e3_bs.html"><span class="k">2</span><span class="pid">ex02e3_bs</span></a></li>
+<li><a class="" href="d61_q1_ordered_set.html"><span class="k">3</span><span class="pid">d61_q1_ordered_set</span></a></li>
+<li><a class="" href="d63_q1b_interval_count.html"><span class="k">4</span><span class="pid">d63_q1b_interval_count</span></a></li>
+<li><a class="" href="d63_q1a_hiatus.html"><span class="k">5</span><span class="pid">d63_q1a_hiatus</span></a></li>
+<li><a class="" href="da68_m_count_value.html"><span class="k">6</span><span class="pid">da68_m_count_value</span></a></li>
+<li><a class="" href="da67_m_chocolate_truffle.html"><span class="k">7</span><span class="pid">da67_m_chocolate_truffle</span></a></li>
+<li><a class="" href="ex01m3.html"><span class="k">8</span><span class="pid">ex01m3</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">02</span><a href="alg-prefix-sums.html" class=""><span class="en">Prefix sums</span><span class="th">ผลรวมสะสม (Prefix sums)</span></a></summary><ul>
+<li><a class="" href="a64_q1_lawn_mowing.html"><span class="k">1</span><span class="pid">a64_q1_lawn_mowing</span></a></li>
+<li><a class="" href="d65_q1c_ice_cream.html"><span class="k">2</span><span class="pid">d65_q1c_ice_cream</span></a></li>
+<li><a class="" href="a65_q2a_huge_array.html"><span class="k">3</span><span class="pid">a65_q2a_huge_array</span></a></li>
+</ul></details>
+<div class="fam"><span class="en">Counting &amp; scanning</span><span class="th">การนับและการกวาด</span></div>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">03</span><a href="alg-counting.html" class=""><span class="en">Counting, hashing &amp; sorting</span><span class="th">การนับ แฮช และการเรียง</span></a></summary><ul>
+<li><a class="" href="ex00e3.html"><span class="k">1</span><span class="pid">ex00e3</span></a></li>
+<li><a class="" href="d62_q1a_vote.html"><span class="k">2</span><span class="pid">d62_q1a_vote</span></a></li>
+<li><a class="" href="d62_q1b_grandfather.html"><span class="k">3</span><span class="pid">d62_q1b_grandfather</span></a></li>
+<li><a class="" href="ex04m1_sort.html"><span class="k">4</span><span class="pid">ex04m1_sort</span></a></li>
+<li><a class="" href="a66_q2a_insertion_count.html"><span class="k">5</span><span class="pid">a66_q2a_insertion_count</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">04</span><a href="alg-one-pass.html" class=""><span class="en">One-pass scans: two pointers, sweep &amp; Kadane</span><span class="th">กวาดรอบเดียว: two pointers, sweep และ Kadane</span></a></summary><ul>
+<li><a class="" href="d57_q3_zuma.html"><span class="k">1</span><span class="pid">d57_q3_zuma</span></a></li>
+<li><a class="" href="a60b_q1_diagsum.html"><span class="k">2</span><span class="pid">a60b_q1_diagsum</span></a></li>
+<li><a class="" href="da68_m2_interesting_events.html"><span class="k">3</span><span class="pid">da68_m2_interesting_events</span></a></li>
+<li><a class="" href="da66_m1_line_monopoly.html"><span class="k">4</span><span class="pid">da66_m1_line_monopoly</span></a></li>
+</ul></details>
+<div class="fam"><span class="en">Backtracking</span><span class="th">การย้อนรอย (Backtracking)</span></div>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">05</span><a href="alg-backtracking-generate.html" class=""><span class="en">Backtracking I: generating sequences</span><span class="th">Backtracking ภาค 1: สร้างลำดับทุกแบบ</span></a></summary><ul>
+<li><a class="" href="ex00e5.html"><span class="k">1</span><span class="pid">ex00e5</span></a></li>
+<li><a class="" href="ex00e4.html"><span class="k">2</span><span class="pid">ex00e4</span></a></li>
+<li><a class="" href="da67_f_abc_permutation.html"><span class="k">3</span><span class="pid">da67_f_abc_permutation</span></a></li>
+<li><a class="" href="da68_f_abcd_permutation.html"><span class="k">4</span><span class="pid">da68_f_abcd_permutation</span></a></li>
+<li><a class="" href="69_AG1.html"><span class="k">5</span><span class="pid">69_AG1</span></a></li>
+<li><a class="" href="a64_q1_permu_before.html"><span class="k">6</span><span class="pid">a64_q1_permu_before</span></a></li>
+<li><a class="" href="ex07e1_nqueen.html"><span class="k">7</span><span class="pid">ex07e1_nqueen</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">06</span><a href="alg-branch-and-bound.html" class=""><span class="en">Backtracking II: search with pruning</span><span class="th">Backtracking ภาค 2: ค้นหาพร้อมตัดกิ่ง</span></a></summary><ul>
+<li><a class="" href="da66_f1_map_walk.html"><span class="k">1</span><span class="pid">da66_f1_map_walk</span></a></li>
+<li><a class="" href="a64_q4_path_sum.html"><span class="k">2</span><span class="pid">a64_q4_path_sum</span></a></li>
+<li><a class="" href="a66_q1a_day_cover.html"><span class="k">3</span><span class="pid">a66_q1a_day_cover</span></a></li>
+<li><a class="" href="a65_q1_tower_defense.html"><span class="k">4</span><span class="pid">a65_q1_tower_defense</span></a></li>
+<li><a class="" href="ex07e3_coloring.html"><span class="k">5</span><span class="pid">ex07e3_coloring</span></a></li>
+</ul></details>
+<div class="fam"><span class="en">Divide &amp; conquer</span><span class="th">แบ่งแยกและเอาชนะ</span></div>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">07</span><a href="alg-divide-and-conquer.html" class=""><span class="en">Divide &amp; conquer</span><span class="th">แบ่งแยกและเอาชนะ (Divide &amp; conquer)</span></a></summary><ul>
+<li><a class="" href="a62_q1a_recur.html"><span class="k">1</span><span class="pid">a62_q1a_recur</span></a></li>
+<li><a class="" href="a60_q1_matmod.html"><span class="k">2</span><span class="pid">a60_q1_matmod</span></a></li>
+<li><a class="" href="a62_q1b_virus.html"><span class="k">3</span><span class="pid">a62_q1b_virus</span></a></li>
+<li><a class="" href="a63_q1b_virus2.html"><span class="k">4</span><span class="pid">a63_q1b_virus2</span></a></li>
+<li><a class="" href="da68_f2_remaining_merge.html"><span class="k">5</span><span class="pid">da68_f2_remaining_merge</span></a></li>
+</ul></details>
+<div class="fam"><span class="en">Greedy</span><span class="th">อัลกอริทึมละโมบ</span></div>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">08</span><a href="alg-greedy.html" class=""><span class="en">Greedy</span><span class="th">อัลกอริทึมละโมบ (Greedy)</span></a></summary><ul>
+<li><a class="" href="ex04e1_interval.html"><span class="k">1</span><span class="pid">ex04e1_interval</span></a></li>
+<li><a class="" href="a58_m_p4.html"><span class="k">2</span><span class="pid">a58_m_p4</span></a></li>
+<li><a class="" href="ex04e2_fknapsack.html"><span class="k">3</span><span class="pid">ex04e2_fknapsack</span></a></li>
+<li><a class="" href="a60b_mid_p1_buffet.html"><span class="k">4</span><span class="pid">a60b_mid_p1_buffet</span></a></li>
+<li><a class="" href="da67_m2_dungeon.html"><span class="k">5</span><span class="pid">da67_m2_dungeon</span></a></li>
+<li><a class="" href="da68_f_game_of_trades.html"><span class="k">6</span><span class="pid">da68_f_game_of_trades</span></a></li>
+</ul></details>
+<div class="fam"><span class="en">Dynamic programming</span><span class="th">กำหนดการพลวัต (DP)</span></div>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">09</span><a href="alg-dp-1d.html" class=""><span class="en">DP I: one-dimensional recurrences</span><span class="th">DP ภาค 1: ความสัมพันธ์เวียนเกิดมิติเดียว</span></a></summary><ul>
+<li><a class="" href="ex02e1_fibo.html"><span class="k">1</span><span class="pid">ex02e1_fibo</span></a></li>
+<li><a class="" href="da66_f1_linear_recurrence.html"><span class="k">2</span><span class="pid">da66_f1_linear_recurrence</span></a></li>
+<li><a class="" href="a62_q1b_chocolate.html"><span class="k">3</span><span class="pid">a62_q1b_chocolate</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">10</span><a href="alg-dp-2d.html" class=""><span class="en">DP II: two-dimensional tables</span><span class="th">DP ภาค 2: ตารางสองมิติ</span></a></summary><ul>
+<li><a class="" href="ex02e2_cnk.html"><span class="k">1</span><span class="pid">ex02e2_cnk</span></a></li>
+<li><a class="" href="ex02m1_triangle.html"><span class="k">2</span><span class="pid">ex02m1_triangle</span></a></li>
+<li><a class="" href="ex03e1_lcs.html"><span class="k">3</span><span class="pid">ex03e1_lcs</span></a></li>
+<li><a class="" href="da68_f_hidden_palindrome.html"><span class="k">4</span><span class="pid">da68_f_hidden_palindrome</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">11</span><a href="alg-knapsack.html" class=""><span class="en">DP III: knapsack &amp; subset sums</span><span class="th">DP ภาค 3: knapsack และผลรวมย่อย</span></a></summary><ul>
+<li><a class="" href="da68_f2_zero_one_subset_sum.html"><span class="k">1</span><span class="pid">da68_f2_zero_one_subset_sum</span></a></li>
+<li><a class="" href="da68_f2_sackknap.html"><span class="k">2</span><span class="pid">da68_f2_sackknap</span></a></li>
+<li><a class="" href="ex07e2_iss.html"><span class="k">3</span><span class="pid">ex07e2_iss</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">12</span><a href="alg-dp-states.html" class=""><span class="en">DP IV: designing the state</span><span class="th">DP ภาค 4: การออกแบบสถานะ</span></a></summary><ul>
+<li><a class="" href="a64_q2_table_no_11.html"><span class="k">1</span><span class="pid">a64_q2_table_no_11</span></a></li>
+<li><a class="" href="da67_f_one_two_apart.html"><span class="k">2</span><span class="pid">da67_f_one_two_apart</span></a></li>
+<li><a class="" href="69_AG2.html"><span class="k">3</span><span class="pid">69_AG2</span></a></li>
+<li><a class="" href="da66_f2_new_game_plus.html"><span class="k">4</span><span class="pid">da66_f2_new_game_plus</span></a></li>
+<li><a class="" href="da67_f_travelling_tourist.html"><span class="k">5</span><span class="pid">da67_f_travelling_tourist</span></a></li>
+</ul></details>
+<div class="fam"><span class="en">Graphs</span><span class="th">กราฟ</span></div>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">13</span><a href="alg-graph-storage.html" class=""><span class="en">Storing a graph</span><span class="th">การเก็บกราฟ</span></a></summary><ul>
+<li><a class="" href="d57_q1_dense.html"><span class="k">1</span><span class="pid">d57_q1_dense</span></a></li>
+<li><a class="" href="d57_q1_sparse.html"><span class="k">2</span><span class="pid">d57_q1_sparse</span></a></li>
+<li><a class="" href="a65_q0_degrees.html"><span class="k">3</span><span class="pid">a65_q0_degrees</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">14</span><a href="alg-bfs.html" class=""><span class="en">Breadth-first search (BFS)</span><span class="th">การค้นหาตามแนวกว้าง (BFS)</span></a></summary><ul>
+<li><a class="" href="ex05m2_connection.html"><span class="k">1</span><span class="pid">ex05m2_connection</span></a></li>
+<li><a class="" href="da68_f_k_connected_city.html"><span class="k">2</span><span class="pid">da68_f_k_connected_city</span></a></li>
+<li><a class="" href="ex05m1_cycle.html"><span class="k">3</span><span class="pid">ex05m1_cycle</span></a></li>
+<li><a class="" href="a62_q2a_pandemic.html"><span class="k">4</span><span class="pid">a62_q2a_pandemic</span></a></li>
+<li><a class="" href="da67_f_border_extend.html"><span class="k">5</span><span class="pid">da67_f_border_extend</span></a></li>
+<li><a class="" href="da66_f1_sea_bridge.html"><span class="k">6</span><span class="pid">da66_f1_sea_bridge</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">15</span><a href="alg-dfs-components.html" class=""><span class="en">DFS &amp; connected components</span><span class="th">DFS และส่วนประกอบเชื่อมโยง</span></a></summary><ul>
+<li><a class="" href="a60a_q3_component.html"><span class="k">1</span><span class="pid">a60a_q3_component</span></a></li>
+<li><a class="" href="69_AGWARM.html"><span class="k">2</span><span class="pid">69_AGWARM</span></a></li>
+<li><a class="" href="a62_q2a_line_graph.html"><span class="k">3</span><span class="pid">a62_q2a_line_graph</span></a></li>
+<li><a class="" href="da66_f2_grid_loop.html"><span class="k">4</span><span class="pid">da66_f2_grid_loop</span></a></li>
+<li><a class="" href="a59_q3_cycle.html"><span class="k">5</span><span class="pid">a59_q3_cycle</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">16</span><a href="alg-dijkstra.html" class=""><span class="en">Dijkstra&#x27;s shortest paths</span><span class="th">เส้นทางสั้นที่สุดแบบ Dijkstra</span></a></summary><ul>
+<li><a class="" href="a61_q2_farthest.html"><span class="k">1</span><span class="pid">a61_q2_farthest</span></a></li>
+<li><a class="" href="da66_f1_buffet_flight.html"><span class="k">2</span><span class="pid">da66_f1_buffet_flight</span></a></li>
+<li><a class="" href="ex06e3_columbia.html"><span class="k">3</span><span class="pid">ex06e3_columbia</span></a></li>
+<li><a class="" href="a58_q3_p3a_hacking.html"><span class="k">4</span><span class="pid">a58_q3_p3a_hacking</span></a></li>
+<li><a class="" href="da68_f2_closed_city.html"><span class="k">5</span><span class="pid">da68_f2_closed_city</span></a></li>
+<li><a class="" href="69_AG4.html"><span class="k">6</span><span class="pid">69_AG4</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#c2185b"><summary><span class="num">17</span><a href="alg-bellman-floyd.html" class=""><span class="en">Bellman–Ford &amp; Floyd–Warshall</span><span class="th">Bellman–Ford และ Floyd–Warshall</span></a></summary><ul>
+<li><a class="" href="ex06e2_shortest.html"><span class="k">1</span><span class="pid">ex06e2_shortest</span></a></li>
+<li><a class="" href="a64_q3_shortest_start.html"><span class="k">2</span><span class="pid">a64_q3_shortest_start</span></a></li>
+<li><a class="" href="ex06m2_exchange.html"><span class="k">3</span><span class="pid">ex06m2_exchange</span></a></li>
+<li><a class="" href="a65_q3a_expressway.html"><span class="k">4</span><span class="pid">a65_q3a_expressway</span></a></li>
+</ul></details>
+<details class="alg" style="--chc:#1d4ed8"><summary><span class="num">18</span><a href="alg-mst.html" class=""><span class="en">Minimum spanning tree: Prim &amp; Kruskal</span><span class="th">ต้นไม้แผ่ทั่วน้อยสุด: Prim และ Kruskal</span></a></summary><ul>
+<li><a class="" href="ex06e1_cable.html"><span class="k">1</span><span class="pid">ex06e1_cable</span></a></li>
+<li><a class="" href="a60a_q3_xor_road.html"><span class="k">2</span><span class="pid">a60a_q3_xor_road</span></a></li>
+<li><a class="" href="da68_f_internet_provider.html"><span class="k">3</span><span class="pid">da68_f_internet_provider</span></a></li>
+<li><a class="" href="69_AG3.html"><span class="k">4</span><span class="pid">69_AG3</span></a></li>
+</ul></details>
+<div class="fam"><span class="en">By course chapter</span><span class="th">ตามบทของคอร์ส</span></div><ul class="chs">
+<li><a class="on" href="ch08.html"><span class="pid">08</span><span class="en">Binary search &amp; prefix sums</span><span class="th">Binary search และผลรวมสะสม</span></a></li>
+<li><a class="" href="ch09.html"><span class="pid">09</span><span class="en">Sorting, hashing &amp; counting</span><span class="th">การเรียง แฮช และการนับ</span></a></li>
+<li><a class="" href="ch10.html"><span class="pid">10</span><span class="en">Sweep, two pointers &amp; Kadane</span><span class="th">Sweep line, two pointers และ Kadane</span></a></li>
+<li><a class="" href="ch11.html"><span class="pid">11</span><span class="en">Recursion &amp; backtracking</span><span class="th">Recursion และ Backtracking</span></a></li>
+<li><a class="" href="ch12.html"><span class="pid">12</span><span class="en">Divide &amp; conquer</span><span class="th">แบ่งแยกและเอาชนะ (Divide &amp; Conquer)</span></a></li>
+<li><a class="" href="ch13.html"><span class="pid">13</span><span class="en">Greedy</span><span class="th">อัลกอริทึมละโมบ (Greedy)</span></a></li>
+<li><a class="" href="ch14.html"><span class="pid">14</span><span class="en">Dynamic programming I</span><span class="th">กำหนดการพลวัต (DP) ภาค 1</span></a></li>
+<li><a class="" href="ch15.html"><span class="pid">15</span><span class="en">Dynamic programming II: states</span><span class="th">DP ภาค 2: การออกแบบสถานะ</span></a></li>
+<li><a class="" href="ch16.html"><span class="pid">16</span><span class="en">Graphs: BFS &amp; DFS</span><span class="th">กราฟ: BFS และ DFS</span></a></li>
+<li><a class="" href="ch17.html"><span class="pid">17</span><span class="en">Shortest paths</span><span class="th">เส้นทางสั้นที่สุด</span></a></li>
+<li><a class="" href="ch18.html"><span class="pid">18</span><span class="en">Minimum spanning tree &amp; DSU</span><span class="th">ต้นไม้แผ่ทั่วน้อยสุด (MST) และ DSU</span></a></li>
+<li><a class="" href="ch19.html"><span class="pid">19</span><span class="en">Mock exam 69</span><span class="th">ข้อสอบเสมือนจริง 69</span></a></li>
+</ul></nav>
+<main><div class="page">
+
+<div class="crumb"><a href="index.html"><span class="en">Home</span><span class="th">หน้าแรก</span></a> › <span class="en">course chapter</span><span class="th">บทในคอร์ส</span> 08</div>
+<div class="phead"><span class="pidbig"><span class="en">Course chapter</span><span class="th">บทในคอร์ส</span> 08</span></div>
+<h1><span class="en">Binary search &amp; prefix sums</span><span class="th">Binary search และผลรวมสะสม</span></h1>
+<p class="en">Precompute running totals, keep things sorted, and find any boundary in O(log n).</p><p class="th">คำนวณผลรวมสะสมไว้ก่อน เก็บข้อมูลให้เรียง แล้วหารอยต่อใด ๆ ได้ใน O(log n)</p>
+<h2><span class="sn">★</span><span class="en">Problems in this chapter</span><span class="th">โจทย์ในบทนี้</span></h2>
+<div class="plist"><a href="ex01e3.html" style="--chc:#c2185b"><span class="pid">ex01e3</span><span class="pt"><span class="en">Binary Search Near</span><span class="th">Binary Search Near (ค้นหาค่าที่ใกล้ที่สุดไม่เกิน x)</span></span><span class="stars">★☆☆</span><span class="pk"><span class="en">Algorithm: Binary search</span><span class="th">อัลกอริทึม: การค้นหาแบบทวิภาค (Binary search)</span></span></a><a href="ex02e3_bs.html" style="--chc:#c2185b"><span class="pid">ex02e3_bs</span><span class="pt"><span class="en">Binary Search Near Repeat</span><span class="th">Binary Search Near Repeat (ค่าซ้ำได้ ตอบดัชนี)</span></span><span class="stars">★☆☆</span><span class="pk"><span class="en">Algorithm: Binary search</span><span class="th">อัลกอริทึม: การค้นหาแบบทวิภาค (Binary search)</span></span></a><a href="d63_q1b_interval_count.html" style="--chc:#c2185b"><span class="pid">d63_q1b_interval_count</span><span class="pt"><span class="en">Interval Count</span><span class="th">Interval Count (นับจำนวนในช่วง)</span></span><span class="stars">★☆☆</span><span class="pk"><span class="en">Algorithm: Binary search</span><span class="th">อัลกอริทึม: การค้นหาแบบทวิภาค (Binary search)</span></span></a><a href="d63_q1a_hiatus.html" style="--chc:#c2185b"><span class="pid">d63_q1a_hiatus</span><span class="pt"><span class="en">Hiatus</span><span class="th">Hiatus (ตอนล่าสุดก่อนเดือนที่ถาม)</span></span><span class="stars">★☆☆</span><span class="pk"><span class="en">Algorithm: Binary search</span><span class="th">อัลกอริทึม: การค้นหาแบบทวิภาค (Binary search)</span></span></a><a href="da68_m_count_value.html" style="--chc:#c2185b"><span class="pid">da68_m_count_value</span><span class="pt"><span class="en">Count Value in Map</span><span class="th">Count Value in Map (นับค่าใน map ตามช่วง)</span></span><span class="stars">★★☆</span><span class="pk"><span class="en">Algorithm: Binary search</span><span class="th">อัลกอริทึม: การค้นหาแบบทวิภาค (Binary search)</span></span></a><a href="a65_q2a_huge_array.html" style="--chc:#1d4ed8"><span class="pid">a65_q2a_huge_array</span><span class="pt"><span class="en">Huge Array</span><span class="th">Huge Array (อาร์เรย์ขนาดมหึมา)</span></span><span class="stars">★★☆</span><span class="pk"><span class="en">Algorithm: Prefix sums</span><span class="th">อัลกอริทึม: ผลรวมสะสม (Prefix sums)</span></span></a><a href="da67_m_chocolate_truffle.html" style="--chc:#c2185b"><span class="pid">da67_m_chocolate_truffle</span><span class="pt"><span class="en">Chocolate Truffle</span><span class="th">Chocolate Truffle (ช็อกโกแลตชิ้นที่ชอบถัดไป)</span></span><span class="stars">★★☆</span><span class="pk"><span class="en">Algorithm: Binary search</span><span class="th">อัลกอริทึม: การค้นหาแบบทวิภาค (Binary search)</span></span></a><a href="a64_q1_lawn_mowing.html" style="--chc:#1d4ed8"><span class="pid">a64_q1_lawn_mowing</span><span class="pt"><span class="en">Lawn Mowing</span><span class="th">Lawn Mowing (ตัดหญ้าตามงบ)</span></span><span class="stars">★★☆</span><span class="pk"><span class="en">Algorithm: Prefix sums</span><span class="th">อัลกอริทึม: ผลรวมสะสม (Prefix sums)</span></span></a><a href="d65_q1c_ice_cream.html" style="--chc:#1d4ed8"><span class="pid">d65_q1c_ice_cream</span><span class="pt"><span class="en">Saving for Ice Cream</span><span class="th">Saving for Ice Cream (เก็บเงินซื้อไอศกรีม)</span></span><span class="stars">★★☆</span><span class="pk"><span class="en">Algorithm: Prefix sums</span><span class="th">อัลกอริทึม: ผลรวมสะสม (Prefix sums)</span></span></a><a href="ex01m3.html" style="--chc:#c2185b"><span class="pid">ex01m3</span><span class="pt"><span class="en">Restaurant</span><span class="th">Restaurant (เวลาที่ลูกค้าได้นั่ง)</span></span><span class="stars">★★★</span><span class="pk"><span class="en">Algorithm: Binary search</span><span class="th">อัลกอริทึม: การค้นหาแบบทวิภาค (Binary search)</span></span></a></div>
+<div class="md en"><h2 id="en-s1"><span class="sn">1</span>Toolkit for this chapter</h2>
+<h3>1. One binary search template for everything</h3>
+<p>Every search here looks for a <strong>boundary</strong>: a yes/no question that is "yes, yes, …, yes, no, …, no" (or the reverse) along a sorted range. Keep two indices with an invariant:</p>
+<pre class="snip hl"><span class="kt">int</span><span class="w"> </span><span class="n">left</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">-1</span><span class="p">,</span><span class="w"> </span><span class="n">right</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w">              </span><span class="c1">// imaginary ends: left is &quot;yes&quot;, right is &quot;no&quot;</span>
+<span class="k">while</span><span class="w"> </span><span class="p">(</span><span class="n">right</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">left</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">1</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">middle</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">left</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="p">(</span><span class="n">right</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">left</span><span class="p">)</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="mi">2</span><span class="p">;</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">yes</span><span class="p">(</span><span class="n">middle</span><span class="p">)</span><span class="p">)</span><span class="w"> </span><span class="n">left</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">middle</span><span class="p">;</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="n">right</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">middle</span><span class="p">;</span>
+<span class="p">}</span>
+<span class="c1">// left = last &quot;yes&quot;, right = first &quot;no&quot;</span></pre>
+<p>No <code>±1</code>, no special case for "not found": left = −1 or right = n say it.</p>
+<h3>2. Which comparison? (duplicates)</h3>
+<table>
+<thead>
+<tr>
+<th>you want</th>
+<th>question</th>
+<th>library</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>first value ≥ x</td>
+<td>A[i] &lt; x</td>
+<td><code>lower_bound(x)</code></td>
+</tr>
+<tr>
+<td>first value &gt; x</td>
+<td>A[i] ≤ x</td>
+<td><code>upper_bound(x)</code></td>
+</tr>
+<tr>
+<td>last value ≤ x</td>
+<td>A[i] ≤ x, take left</td>
+<td><code>upper_bound(x) − 1</code></td>
+</tr>
+<tr>
+<td>how many in [lo, hi]</td>
+<td></td>
+<td><code>upper_bound(hi) − lower_bound(lo)</code></td>
+</tr>
+</tbody>
+</table>
+<h3>3. Binary search on the answer</h3>
+<p>If you cannot compute the answer but can <strong>check</strong> a guess, and the check is monotone ("if t works, every bigger t works"), search over the answer values. Cost = check × log(range). See Restaurant.</p>
+<h3>4. Prefix sums</h3>
+<p><code>before[i] = A[0] + … + A[i−1]</code> makes any range sum O(1): <code>before[r+1] − before[l]</code>. With non-negative terms, <code>before</code> is sorted, so "how far until the sum passes a limit" is itself a binary search (Lawn Mowing, Saving for Ice Cream, Huge Array).</p>
+<h3>How to recognise these problems</h3>
+<ul>
+<li>Many queries about one fixed set → sort once (or build prefix sums once), then O(log n) per query.</li>
+<li>Huge sizes (10⁹, 10¹², 10¹⁸) that cannot be simulated → count instead, then search.</li>
+<li>"Next / previous / latest before" → successor / predecessor search, often after encoding the key as one number.</li>
+</ul></div><div class="md th"><h2 id="th-s1"><span class="sn">1</span>ชุดเครื่องมือของบทนี้</h2>
+<h3>1. แม่แบบ binary search เดียวใช้ได้ทุกข้อ</h3>
+<p>การค้นหาทุกข้อในบทนี้หา <strong>รอยต่อ</strong>: คำถามใช่/ไม่ใช่ที่เป็น "ใช่, ใช่, …, ใช่, ไม่, …, ไม่" (หรือกลับกัน) ตามช่วงที่เรียงแล้ว ใช้ดัชนีสองตัวกับเงื่อนไขคงที่:</p>
+<pre class="snip hl"><span class="kt">int</span><span class="w"> </span><span class="n">left</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">-1</span><span class="p">,</span><span class="w"> </span><span class="n">right</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">n</span><span class="p">;</span><span class="w">              </span><span class="c1">// ปลายสมมติ: left คือ &quot;ใช่&quot;, right คือ &quot;ไม่&quot;</span>
+<span class="k">while</span><span class="w"> </span><span class="p">(</span><span class="n">right</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">left</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">1</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">middle</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">left</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="p">(</span><span class="n">right</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">left</span><span class="p">)</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="mi">2</span><span class="p">;</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">yes</span><span class="p">(</span><span class="n">middle</span><span class="p">)</span><span class="p">)</span><span class="w"> </span><span class="n">left</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">middle</span><span class="p">;</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="n">right</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">middle</span><span class="p">;</span>
+<span class="p">}</span>
+<span class="c1">// left = &quot;ใช่&quot; ตัวสุดท้าย, right = &quot;ไม่&quot; ตัวแรก</span></pre>
+<p>ไม่มี <code>±1</code> ไม่มีกรณีพิเศษ "หาไม่เจอ": left = −1 หรือ right = n บอกเอง</p>
+<h3>2. ใช้การเปรียบเทียบแบบไหน? (ค่าซ้ำ)</h3>
+<table>
+<thead>
+<tr>
+<th>ต้องการ</th>
+<th>คำถาม</th>
+<th>ไลบรารี</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ค่าแรกที่ ≥ x</td>
+<td>A[i] &lt; x</td>
+<td><code>lower_bound(x)</code></td>
+</tr>
+<tr>
+<td>ค่าแรกที่ &gt; x</td>
+<td>A[i] ≤ x</td>
+<td><code>upper_bound(x)</code></td>
+</tr>
+<tr>
+<td>ค่าสุดท้ายที่ ≤ x</td>
+<td>A[i] ≤ x แล้วเอา left</td>
+<td><code>upper_bound(x) − 1</code></td>
+</tr>
+<tr>
+<td>มีกี่ตัวใน [lo, hi]</td>
+<td></td>
+<td><code>upper_bound(hi) − lower_bound(lo)</code></td>
+</tr>
+</tbody>
+</table>
+<h3>3. Binary search บนคำตอบ</h3>
+<p>ถ้าคำนวณคำตอบตรง ๆ ไม่ได้ แต่ <strong>ตรวจ</strong> ค่าที่เดาได้ และการตรวจเป็นทางเดียว ("ถ้า t ใช้ได้ ทุก t ที่มากกว่าก็ใช้ได้") ให้ค้นบนค่าของคำตอบ ต้นทุน = การตรวจ × log(ช่วง) ดู Restaurant</p>
+<h3>4. ผลรวมสะสม</h3>
+<p><code>before[i] = A[0] + … + A[i−1]</code> ทำให้ผลรวมช่วงใด ๆ เป็น O(1): <code>before[r+1] − before[l]</code> เมื่อพจน์ไม่ติดลบ <code>before</code> เรียงอยู่แล้ว "ไปได้ไกลแค่ไหนก่อนผลรวมเกินขีด" จึงเป็น binary search อีกที (Lawn Mowing, Saving for Ice Cream, Huge Array)</p>
+<h3>วิธีสังเกตโจทย์แบบนี้</h3>
+<ul>
+<li>คำถามจำนวนมากบนเซตเดียว → เรียงครั้งเดียว (หรือสร้างผลรวมสะสมครั้งเดียว) แล้ว O(log n) ต่อคำถาม</li>
+<li>ขนาดมหาศาล (10⁹, 10¹², 10¹⁸) ที่จำลองไม่ได้ → นับแทน แล้วค้นหา</li>
+<li>"ถัดไป / ก่อนหน้า / ล่าสุดก่อน" → หาตัวถัดไป / ตัวก่อนหน้า มักหลังเข้ารหัสคีย์เป็นตัวเลขเดียว</li>
+</ul></div>
+
+</div></main>
+</div>
+<script src="assets/site.js"></script>
+</body>
+</html>
